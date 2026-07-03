@@ -11,7 +11,7 @@ An index of journal articles, conference papers and research publications by AC.
 | 2025 | Journal article | Mapping Soundscape Research: Authors, Institutions, and Collaboration Networks | Acoustics | [DOI](https://doi.org/10.3390/acoustics7020038) |
 | 2023 | Journal article | Carbon-Neutrality Research in China—Trends and Emerging Themes | World | [DOI](https://doi.org/10.3390/world4030031) |
 | 2023 | Journal article | A Bibliometric Study of Carbon Neutrality: 2001–2022 | HKIE Transactions | [DOI](https://doi.org/10.33430/V30N2THIE-2022-0056) |
-| 2021 | Journal article | International Collaboration on Acoustics: Orchestrating Five Essential Elements | The Journal of the Acoustical Society of America | [Programme](https://acousticalsociety.org/wp-content/uploads/2021/01/AiF_program_5_28.pdf) |
+| 2021 | Journal article | Promoting Global Acoustical Collaboration | The Journal of the Acoustical Society of America | [Link](https://acousticstoday.org/wp-content/uploads/2024/02/Promoting-Global-Acoustical-Collaboration-Andy-W.-L.-Chung-and-Adrian-KC-Lee.pdf)<br>[Programme - International Collaboration on Acoustics: Orchestrating Five Essential Elements](https://acousticalsociety.org/wp-content/uploads/2021/01/AiF_program_5_28.pdf) |
 | 2021 | Journal article | Sound and the Healthy City | Cities & Health | [DOI](https://doi.org/10.1080/23748834.2020.1821980) |
 | 2020 | Conference paper | A Comparative Study of Restaurant Sonic Environments in Singapore, Macao SAR, and Hong Kong SAR | Proceedings of Meetings on Acoustics | [DOI](https://doi.org/10.1121/2.0001242) |
 | 2020 | Journal article | Smart City Development and Sound Planning in Macao | Technical Acoustics | [DOI](https://doi.org/10.16300/j.cnki.1000-3630.2020.05.016) |
